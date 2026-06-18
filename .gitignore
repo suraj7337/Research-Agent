@@ -1,0 +1,15 @@
+*.pyc
+backend/research-agent-venv/
+backend/.env
+backend/sample_files/
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Generated reports
+reports/
+
+# Environment
+.env
